@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Javascript</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="/image/myIcon.png" type="image/x-icon" />
+  </head>
+  <body>
+    <header class="header">
+      <h1>Javascript Guide</h1>
+    </header>
+    <hr />
+    <h1>basic in js</h1>
+    <h1 id="Kapoy"></h1>
+    <p id="try"></p>
+    <hr />
+    <!-- How to accept user input -->
+    <h1>Accept User Input</h1>
+
+    <!-- Professional Way = HTML Textbox -->
+    <h2 id="wel" style="text-align: center; font-size: 2em">Welcome</h2>
+    <label for="wala">First Name:</label>
+    <input type="text" id="wala" />
+
+    <button type="submit" id="mySubmit">Save</button>
+
+    <hr />
+    <h1>Const</h1>
+    <label for="">Radius</label>
+    <input type="text" id="input-radius" />
+    <button id="radius-submit">Submit</button>
+    <h2 id="radius-results"></h2>
+
+    <!-- Counter Program -->
+    <hr />
+    <h1>Counter Program</h1>
+    <div class="count-body">
+      <label for="" id="countlabel" class="countlabel">0</label>
+      <div class="count-container">
+        <button id="decreaseBtn" class="countBtn dec-btn">-</button>
+        <button id="resetBtn" class="countBtn">reset</button>
+        <button id="increaseBtn" class="countBtn dec-btn">+</button>
+      </div>
+    </div>
+
+    <!--Random Number Generator-->
+    <hr />
+    <div class="RanNumGen-body">
+      <h1>Random Number Generator</h1>
+      <button id="RanNumGenBtn">Roll</button>
+      <br />
+      <label for="" id="randomLabel"></label>
+    </div>
+
+    <!-- If Else Statement -->
+    <hr />
+    <h1>If Else Statement</h1>
+    <div class="if-body">
+      <label for="">Enter your age: </label>
+      <input type="text" id="AgeInput" />
+      <button type="submit" id="AgeSubmit">Submit</button>
+      <p id="ageResult"></p>
+    </div>
+
+    <hr />
+    <h1>Check Property</h1>
+    <div class="check-body">
+      <input type="checkbox" id="checkInput" name="check" />
+      <label for="checkInput">Checkbox</label>
+
+      <input type="radio" id="radioInput" name="check" />
+      <label for="radioInput">Paypal</label>
+
+      <input type="radio" id="radioInput1" name="check" />
+      <label for="radioInput1">G-cash</label>
+
+      <button type="button" id="checkSubmit" onclick="checks()">Submit</button>
+
+      <p id="subresult"></p>
+      <p id="payresult"></p>
+    </div>
+
+    <hr />
+    <h1>Ternary Operator</h1>
+    <div class="ternary-body"></div>
+
+    <hr />
+    <div class="callback-body">
+      <h1>Callback</h1>
+      <h2 id="myh3" style="text-align: center; font-size: 5em"></h2>
+    </div>
+    <script src="brocode.js"></script>
+  </body>
+</html>

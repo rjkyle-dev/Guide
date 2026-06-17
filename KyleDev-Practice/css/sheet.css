@@ -1,0 +1,108 @@
+body{
+  background-color: hsl(160, 86%, 23%);
+  margin: 0%;
+  box-sizing: border-box;
+
+}
+/* Dropdown */
+.dropdown{
+  display: inline-block;
+}
+.dropdown button{
+  background-color: rgb(148, 139, 128);
+  color: rgb(19, 0, 0);
+  padding: 10px 15px;
+  border:none;
+  cursor:pointer;
+}
+.dropdown a{
+  display: block;
+  color: black;
+  text-decoration: none;
+  padding: 10px 15px;
+}
+.dropdown .list{
+  display: none;
+  position: absolute;
+  background-color: aquamarine;
+  min-width: 100px;
+  box-shadow: 2px 2px 5px black;
+}
+.dropdown:hover .list{
+  display: block;
+}
+.dropdown:hover button{
+  background-color: rgb(255, 0, 0);
+}
+.dropdown a:hover{
+  background-color: rgb(170, 0, 255);
+}
+
+/* Navigation */
+.navbar ul{
+  list-style-type: none;
+  background-color: hsl(33, 14%, 84%);
+  padding: 0%;
+  margin: 0%;
+  overflow: hidden;
+}
+.navbar a{
+  text-decoration: none;
+  color: black;
+  padding: 15px;
+  text-align: center;
+  display: block;
+}
+.navbar li{
+  float: left;
+}
+.navbar a:hover{
+  background-color: hsl(165, 5%, 16%);
+  color: white;
+}
+
+/* Semantic */
+.semantic-body{
+  box-sizing: border-box;
+  text-align: center;
+  margin: 0%;
+}
+header{
+  background-color: hsl(170, 3%, 58%);
+  text-align: center;
+  padding: 25px;
+}
+.nav-semantic{
+  background-color: hsl(180, 2%, 36%);
+  height: 50px;
+}
+aside{
+  background-color: hsl(0, 0%, 100%);
+  width: 20%;
+  float: left;
+  padding: 10px;
+}
+section{
+  background-color: hsl(241, 91%, 35%);
+  width: 40%;
+  float: left;
+  padding: 10px;
+}
+article{
+  background-color: hsl(0, 100%, 50%);
+  width: 40%;
+  float: left;
+  padding: 10px;
+}
+footer{
+  display: block;
+  clear: both;
+  background-color: blueviolet;
+  text-align: center;
+  padding: 25px;
+}
+@media screen and (max-width:600px)  {
+  aside, section, article{
+    width: 100%;
+  }
+}

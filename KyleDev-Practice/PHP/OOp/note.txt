@@ -1,0 +1,12 @@
+OOP
+
+ENCAPSULATION - Hold things together
+ =1 class and has a lot of function, under of the class
+
+ABSTRACTION - abstract, to be less specific
+
+INHERITANCE - copying other function
+ =has class circle extends shape(){}
+
+ Polymorphism - Poly = forms, morphism = many.
+              - one function can work differently depending  on the situation 

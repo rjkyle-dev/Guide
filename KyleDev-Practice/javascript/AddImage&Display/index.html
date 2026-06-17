@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add | Display</title>
+</head>
+<body> 
+  
+  <label for="image" style="cursor: pointer;">
+  <img src="user.png" alt="profile" style="object-fit: cover; width: 100px;" class="image_display">
+  <input type="file" name="image" id="image" style="display: none;" onchange="display_image(this.files[0])">
+  </label>
+  <script>
+    function display_image(file)
+    {
+      document.querySelector(".image_display").src = URL.createObjectURL(file);
+    }
+  </script>
+</body>
+</html>

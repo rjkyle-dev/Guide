@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Batman",
+    "age": 59,
+    "isEmployed": true,
+    "hobbies": "PlayAtNight"
+  },
+  {
+    "name": "Spider",
+    "age": 49,
+    "isEmployed": true,
+    "hobbies": ["Catch Insects","Save People"]
+  }
+]

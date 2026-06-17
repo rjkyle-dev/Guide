@@ -1,0 +1,71 @@
+body{
+  background-color: hsl(0, 1%, 21%);
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 99%;
+  height: 100vh;
+}
+form{
+  background-color: rgb(140, 153, 153);
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 30%;
+  /* max-width: 10%; */
+  height: 30em;
+  box-shadow: 7px 7px 5px black;
+}
+h1{
+  color: rgb(18, 69, 117);
+  font-size: 3em;
+  margin: 1rem 0rem 0rem 0rem;
+}
+#textTemp{
+  text-align: center;
+  font-size: 1.5em;
+  margin: 2rem 0rem 0rem 0rem;
+}
+#result{
+  text-align: center;
+  font-size: 2em;
+  /* padding: -10px 10px 20px 20px; */
+  
+}
+.radio{
+  position: relative;
+  left: -6rem;
+  top: 1rem;
+}
+label{
+ font-size: 2em;
+ position: relative;
+ top: -0.6rem; 
+}
+.submit{
+  padding: 5px 10px;
+  margin-top: 2em;
+  font-size: 1em;
+  border-radius: 20px;
+  outline: none;
+  border: none;
+}
+.submit:hover{
+  padding: 5px 10px;
+  margin-top: 2em;
+  /* font-size: 0.8em; */
+  background-color: hsl(210, 7%, 29%);
+  color: white;
+
+}
+.submit:active{
+  padding: 5px 10px;
+  margin-top: 2em;
+  /* font-size: 0.8em; */
+  background-color: hsl(210, 4%, 51%);
+  color: hsl(0, 10%, 84%);
+  border: 1px solid black;
+
+}

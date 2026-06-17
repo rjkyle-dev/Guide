@@ -1,0 +1,10 @@
+{
+  "liveServer.settings.port": 5501,
+  "files.autoSave": "afterDelay",
+  "editor.fontSize": 15,
+  "editor.renderWhitespace": "boundary",
+  "editor.wordWrap": "on",
+  "editor.formatOnPaste": true,
+  "editor.formatOnSave": true,
+  "files.autoGuessEncoding": true
+}

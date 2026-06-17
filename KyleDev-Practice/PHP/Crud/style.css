@@ -1,0 +1,129 @@
+*{
+  margin: 0%;
+  padding: 0%;
+   font-family: 'Segoe UI', sans-serif;
+}
+body{
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ height: 100vh;
+ width: 100%;
+ background-color: rgb(212, 191, 191);
+}
+.form-container{
+  width: 25%;
+  position: relative;
+  padding: 2rem;
+  background-color: rgb(250, 249, 250);
+  border: 2px solid black;
+  border-radius: 10px;
+  box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.781);
+  margin: -5rem 0 10rem 0;
+}
+.form{
+  padding: 2rem;
+}
+.form-control{
+  position: relative;
+  margin: 2rem 0;
+  /* background-color: red; */
+}
+.form-control span{
+ color: black;
+  font-weight: 700;
+  font-size: 1.5rem;
+  position: absolute;
+  top: -1rem;
+}
+.form-control input{
+  margin: 1rem 0 0 0;
+  width: 95%;
+  padding: 0.5rem;
+  outline: none;
+  font-size: large;
+}
+.button-create{
+  position: relative;
+  /* background-color: aqua; */
+  margin: 3rem 3rem;
+ 
+}
+.form .button{
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  padding: 1em 3rem;
+  border: none;
+  color: black;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 10px;
+  background-color: rgb(231, 238, 238);
+   box-shadow: 2px 7px 10px black;
+}
+.form .button:hover{
+  background-color: rgb(131, 143, 143);
+  color: white;
+}
+.form .button:active{
+  background-color: rgb(231, 238, 238);
+  color: rgb(0, 0, 0);
+  outline: none;
+}
+section{
+  /* min-height: 100vh; */
+  display: flex;
+  justify-content: center;
+  margin-top: -7%;
+  min-width: 80%;
+}
+table, td, th{
+  padding: 2rem 3rem;
+}
+section.table-container{
+  width: 82vw;
+  height: 30vh;
+}
+td, th{
+  font-size: 2em;
+  padding: 2rem;
+  border: solid black 1px;
+}
+td{
+  padding: 2rem 6rem;
+  height: auto;
+  overflow: hidden;
+  
+}
+th{
+  padding: 1rem 0 0rem 0;
+  background-color: rd;
+}
+tbody .actions{
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+}
+.actions input{
+  margin: 0rem;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  font-size: 0.6em;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+.actions input:hover{
+ background-color: rgb(129, 138, 138);
+ color: white;
+ font-weight: bold;
+}
+.actions input:active{
+ background-color: rgb(255, 255, 255);
+ color: rgb(0, 0, 0);
+ font-weight: bold;
+}

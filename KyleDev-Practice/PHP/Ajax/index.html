@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ajax</title>
+  
+</head>
+<body>
+
+   <script>
+    
+    $(document).ready(function(){
+      $("#btn").click(function(){
+        $('#test').load("data.txt",{
+          name: "Kyle",
+          lastname: "Labrador"
+        }, function(){
+          alert("Hello Fucker!");
+        }
+      );
+      });
+    });
+   </script>
+
+  <div id="test">
+    <p>This is the first content</p>
+  </div>
+
+  <button id="btn">Click to change</button>
+
+  <script src="/jquery/jquery.min.js"></script>
+</body>
+</html>

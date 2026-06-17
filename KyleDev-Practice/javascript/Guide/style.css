@@ -1,0 +1,117 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  top: 0%;
+  right: 0%;
+}
+* h1 {
+  text-align: center;
+  color: white;
+}
+body {
+  background-color: hsl(0, 1%, 41%);
+  width: 99%;
+  height: 100vh;
+  margin: 70px 0px 0px 0px;
+}
+.header {
+  background-color: hsl(0, 5%, 22%);
+  color: aliceblue;
+  position: fixed;
+  width: 99%;
+  height: 50px;
+  z-index: 2;
+  padding: 10px 15px;
+  /* margin: 0px 0px 0px 10px; */
+}
+/* Count Program */
+.count-body {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+}
+.countlabel {
+  display: block;
+  position: absolute;
+  top: -15px;
+  color: black;
+  font: bold 3em Helvetica;
+}
+.count-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 25px 0px 0px 0px;
+}
+.count-container button {
+  font-size: 20px;
+}
+.countBtn {
+  display: block;
+  padding: 10px 15px;
+  background: hsl(221, 85%, 56%);
+  border: 2px solid hsl(0, 4%, 10%);
+  border-radius: 5%;
+}
+.countBtn:hover {
+  font-size: 16px;
+  background-color: hsl(220, 46%, 70%);
+  cursor: pointer;
+}
+
+/* Random Number Generator */
+.RanNumGen-body {
+  font-family: Verdana;
+  text-align: center;
+}
+#RanNumGenBtn {
+  font-size: 3em;
+  padding: 5px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#randomLabel {
+  font-size: 3em;
+}
+/* If Else Statement */
+.if-body {
+  width: 100%;
+  height: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Check Property */
+.check-body {
+  /* position: static; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 50vh;
+  gap: 5px;
+}
+#checkSubmit {
+  padding: 10px 15px;
+  font-size: 1em;
+}
+
+/* Ternary Operator */
+.ternary-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 50vh;
+  gap: 5px;
+}
+.callback-body {
+  width: 99%;
+  height: 20%;
+}

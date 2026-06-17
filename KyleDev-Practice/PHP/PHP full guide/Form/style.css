@@ -1,0 +1,9 @@
+.for-error{
+  color:red;
+  font-size: 2.5rem;
+}
+.for-success{
+  color:rgb(0, 255, 13);
+  font-size: 2.5rem;
+
+}

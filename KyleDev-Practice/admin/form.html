@@ -1,0 +1,55 @@
+   <!-- form -->
+       <!-- action attribute is sent an data in the specific file -->
+       <form action="home.html" method="post" enctype="multipart/form-data">
+       
+        <label for="username">Username</label>
+           <input type="text" name="username" 
+          placeholder="Gwapo" maxlength="10"  id="username">
+<br>
+        <label for="Email">Email Address</label>
+           <input type="email" placeholder="email@gmail.com" id="Email">
+<br>
+        <label for="password">Password</label>
+        <input type="password" maxlength="16"  id="password">
+<br>
+        <label for="phone">Phone No.</label>
+        <input type="tel" name="phone" id="phone" 
+       placeholder="123-456-7890" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+<br>
+       <label for="bdate">Birth Date</label>
+       <input type="date" id="bdate">
+       <br>
+
+       <label for="quan">Quantity</label>
+       <input type="number" id="quan" min="0" max="99" value="1"><br>
+
+       <label for="title">Title:</label>
+       <label for="mr">Mr.</label>
+       <input type="radio" id="mr" value="Mr." name="title">
+
+       <label for="ms">Ms.</label>
+       <input type="radio" id="ms" value="Ms." name="title"><br>
+
+       <!-- dropdown -->
+       <label for="pay">Payment</label>
+       <select name="payment" id="pay">
+         <option value="Gcash">Gcash</option>
+         <option value="Paypal">Paypal</option>
+         <option value="Maya">Maya</option>
+       </select><br>
+ 
+        <!-- checkbox -->
+       <label for="check">Checkbox</label>
+       <input type="checkbox" id="check"><br>
+
+       <!-- commment -->
+       <label for="commment">Comment</label><br>
+       <textarea name="comment" id="comment" rows="3" cols="25"></textarea>
+       <br>
+       <!-- file upload -->
+       <label for="file">File</label>
+       <input type="file" name="file" id="file" accept="image/png, image/jpeg, image/gif"><br>
+
+            <input type="reset">
+           <input type="submit">
+    </form>

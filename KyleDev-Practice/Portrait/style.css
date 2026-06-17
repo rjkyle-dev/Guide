@@ -1,0 +1,21 @@
+*{
+  margin: 0%;
+  padding: 0%;
+}
+section{
+  background-color: rgb(14, 14, 14);
+  height: 100vh;
+  overflow: hidden;
+}
+p{
+  background: url(Rhea.png);
+   background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  font-size: 1em;
+  line-height: 1em;
+  letter-spacing: 1px;
+  -webkit-background-clip: text;
+  color: transparent;
+}

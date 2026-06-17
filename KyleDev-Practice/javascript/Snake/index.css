@@ -1,0 +1,27 @@
+#gameContainer
+{
+  text-align: center;
+}
+#gameBoard
+{
+  border: 3px solid black;
+}
+#scoreText
+{
+  font-family: "Permanent Marker", cursive;
+  font-size: 40px;
+}
+#resetBtn, #startBtn
+{
+  padding:10px 20px;
+  font-size: 2rem;
+  border: 2px solid black;
+  border-radius: 10px;
+  background: black;
+  color: aliceblue;
+  cursor: pointer;
+}
+#resetBtn:hover
+{
+ background: rgb(39, 39, 39);  
+}

@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>home</title>
+    <link rel="icon" type="image/png" href="/image/myIcon.png" />
+   <link rel="stylesheet" href="/css/style.css">
+  </head>
+  <body>
+    <!-- Header -->
+    <div class="main-div">
+
+     <header>
+      <div id="header" class="head">
+        <h1 id="h1">Web Developer</h1>
+      </div>
+     </header>
+    <!-- audio -->
+<main>
+     <div class="audio">
+    <audio src="" controls autoplay muted loop>
+      <source src="kyle.mp3" type="audio/wav" />
+
+      <source src="kyle.mp3" type="audio/mpeg" />
+    </audio>
+  </div>
+    <!-- video -->
+     <div class="video">
+    <video src="/video/Python-Lyrics.mp4" width="300px" controls autoplay muted loop></video>
+
+    <video >
+      <!-- <source src="/video/Python-Lyrics.mp4" width="500px" controls autoplay muted loop type="video/mp4" />
+      <source src="kyle.mp4" type="video/webm" /> -->
+    </video>
+  </div>
+</div>
+    <!-- favicon size 96x96 pixels -->
+    <link rel="icon" type="image/png" href="/image/myIcon.png" />
+
+    <!-- button with js function -->
+    <div  class="btn">
+    <button
+     
+      onclick="message()"
+      style="
+        font-size: 20px;
+        background-color: brown;
+        color: aliceblue;
+        border-radius: 25px;
+      "
+    >
+      Enter
+    </button>
+  </div>
+    <p id="ako">Ako</p>
+
+    <script>
+      function message() {
+        document.getElementById("ako").innerHTML = "or Siya?";
+      }
+    </script>
+
+    <!-- form -->
+    <!-- action attribute is sent an data in the specific file -->
+    <form action="home.html" method="post" enctype="multipart/form-data">
+      <label for="username">Username</label>
+      <input
+        type="text"
+        name="username"
+        placeholder="Gwapo"
+        maxlength="10"
+        id="username"
+      />
+      <br />
+      <label for="Email">Email Address</label>
+      <input type="email" placeholder="email@gmail.com" id="Email" />
+      <br />
+      <label for="password">Password</label>
+      <input type="password" maxlength="16" id="password" />
+      <br />
+      <label for="phone">Phone No.</label>
+      <input
+        type="tel"
+        name="phone"
+        id="phone"
+        placeholder="123-456-7890"
+        pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+      />
+      <br />
+      <label for="bdate">Birth Date</label>
+      <input type="date" id="bdate" />
+      <br />
+
+      <label for="quan">Quantity</label>
+      <input type="number" id="quan" min="0" max="99" value="1" /><br />
+
+      <label for="title">Title:</label>
+      <label for="mr">Mr.</label>
+      <input type="radio" id="mr" value="Mr." name="title" />
+
+      <label for="ms">Ms.</label>
+      <input type="radio" id="ms" value="Ms." name="title" /><br />
+
+      <!-- dropdown -->
+      <label for="pay">Payment</label>
+      <select name="payment" id="pay">
+        <option value="Gcash">Gcash</option>
+        <option value="Paypal">Paypal</option>
+        <option value="Maya">Maya</option></select
+      ><br />
+
+      <!-- checkbox -->
+      <label for="check">Checkbox</label>
+      <input type="checkbox" id="check" /><br />
+
+      <!-- commment -->
+      <label for="commment">Comment</label><br />
+      <textarea name="comment" id="comment" rows="3" cols="25"></textarea>
+      <br />
+      <!-- file upload -->
+      <label for="file">File</label>
+      <input
+        type="file"
+        name="file"
+        id="file"
+        accept="image/png, image/jpeg, image/gif"
+      /><br />
+
+      <input type="reset" />
+      <input type="submit" />
+    </form>
+
+    <!-- Text Shadow -->
+     <div id="box">
+      <h1 id="kyle">Kyle Dev</h1>
+     </div>
+
+     <!-- Way to center the div tags -->
+      <div class="boxs">
+      <div class="container">
+        <h1>1</h1>
+      </div>
+      <div class="container3">
+        <h1>2</h1>
+      </div>
+    </div>
+
+      <!-- Box Shadow -->
+       <div class="boxs1">
+      <div class="box-shadow">
+         <span>shadow</span>
+      </div>
+    </div>
+
+      <div class="container1">
+        <h1>3</h1>
+      </div>
+     <!-- Margin -->
+     <hr>
+     <div class="margin-body">
+      <div class="margin">
+        <h1 style="text-align: center;">Margin</h1>
+      </div>
+      <br>
+      <div class="boxx" id="boxx1">box 1</div>
+      <div class="boxx" id="boxx2">box 2</div>
+    </div>
+      
+    <!-- Float -->
+     <hr>
+     <div class="floats">
+     <H1 style="text-align: center;">Float</H1>
+     <div class="float">
+      <img src="/image/MyIDPicture.jpg" height="150px" id="float" alt="float">
+    </div>
+    <p style="font-size: 13px;">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum, officiis velit pariatur similique, voluptates possimus cum nostrum ad eveniet quia magnam, nesciunt excepturi soluta. Similique illum quibusdam voluptatum a praesentium.
+
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti enim aliquid beatae autem accusamus voluptatibus quidem at recusandae ipsa minima dolorum mollitia, labore tempore exercitationem aliquam dolore. Quaerat, recusandae assumenda?
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Incidunt porro excepturi dolorum eligendi minima, nemo doloremque perspiciatis provident, ducimus repellendus eos quidem culpa facilis adipisci, eum praesentium illo amet facere?
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti enim aliquid beatae autem accusamus voluptatibus quidem at recusandae ipsa minima dolorum mollitia, labore tempore exercitationem aliquam dolore. Quaerat, recusandae assumenda?
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Incidunt porro excepturi dolorum eligendi minima, nemo doloremque perspiciatis provident, ducimus repellendus eos quidem culpa facilis adipisci, eum praesentium illo amet facere?
+      
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti enim aliquid beatae autem accusamus voluptatibus quidem at recusandae ipsa minima dolorum mollitia, labore tempore exercitationem aliquam dolore. Quaerat, recusandae assumenda?
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Incidunt porro excepturi dolorum eligendi minima, nemo doloremque perspiciatis provident, ducimus repellendus eos quidem culpa facilis adipisci, eum praesentium illo amet facere?
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti enim aliquid beatae autem accusamus voluptatibus quidem at recusandae ipsa minima dolorum mollitia, labore tempore exercitationem aliquam dolore. Quaerat, recusandae assumenda?
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Incidunt porro excepturi dolorum eligendi minima, nemo doloremque perspiciatis provident, ducimus repellendus eos quidem culpa facilis adipisci, eum praesentium illo amet facere?
+      
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti enim aliquid beatae autem accusamus voluptatibus quidem at recusandae ipsa minima dolorum mollitia, labore tempore exercitationem aliquam dolore. Quaerat, recusandae assumenda?
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Incidunt porro excepturi dolorum eligendi minima, nemo doloremque perspiciatis provident, ducimus repellendus eos quidem culpa facilis adipisci, eum praesentium illo amet facere?
+      
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti enim aliquid beatae autem accusamus voluptatibus quidem at recusandae ipsa minima dolorum mollitia, labore tempore exercitationem aliquam dolore. Quaerat, recusandae assumenda?
+    </p>
+    <br>
+    <div class="float1">
+    <img src="/image/MyIDPicture.jpg" height="150px" id="float1" alt="float">
+  </div>
+    <p style="font-size: 13px;">
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Incidunt porro excepturi dolorum eligendi minima, nemo doloremque perspiciatis provident, ducimus repellendus eos quidem culpa facilis adipisci, eum praesentium illo amet facere?
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti enim aliquid beatae autem accusamus voluptatibus quidem at recusandae ipsa minima dolorum mollitia, labore tempore exercitationem aliquam dolore. Quaerat, recusandae assumenda?
+    
+     
+    </p>
+  </div>
+  <!-- OverFLow -->
+   <hr>
+   <div class="overflow-body">
+   <h1>overflow</h1>
+   <div class="overflow">
+    <h1 style="text-align: center;">Hidden</h1>
+    <pre>
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit facere ipsum, vel maxime qui voluptate recusandae accusamus autem est cupiditate earum rem provident repudiandae suscipit temporibus reiciendis iste voluptatem consectetur?
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint debitis, ea molestiae quaerat sequi odit illo ab, non vero eum exercitationem, distinctio officia quas. Repellat numquam unde placeat quo fuga!
+    </pre>
+   </div>
+   
+   <!-- visible -->
+   <div class="visible">
+    <h1 style="text-align: center;">Visble</h1>
+    <pre>
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+    </pre>
+   </div>
+
+     <!-- scroll -->
+     <div class="scroll">
+      <h1 style="text-align: center;">Scroll</h1>
+      <pre>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit facere ipsum, vel maxime qui voluptate recusandae accusamus autem est cupiditate earum rem provident repudiandae suscipit temporibus reiciendis iste voluptatem consectetur?
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint debitis, ea molestiae quaerat sequi odit illo ab, non vero eum exercitationem, distinctio officia quas. Repellat numquam unde placeat quo fuga!
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit facere ipsum, vel maxime qui voluptate recusandae accusamus autem est cupiditate earum rem provident repudiandae suscipit temporibus reiciendis iste voluptatem consectetur?
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint debitis, ea molestiae quaerat sequi odit illo ab, non vero eum exercitationem, distinctio officia quas. Repellat numquam unde placeat quo fuga!
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit facere ipsum, vel maxime qui voluptate recusandae accusamus autem est cupiditate earum rem provident repudiandae suscipit temporibus reiciendis iste voluptatem consectetur?
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint debitis, ea molestiae quaerat sequi odit illo ab, non vero eum exercitationem, distinctio officia quas. Repellat numquam unde placeat quo fuga!
+      </pre>
+     </div>
+
+        <!-- auto-->
+         <h1>Auto</h1>
+   <div class="auto">
+    <h1 style="text-align: center;">Auto</h1>
+    <pre>
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit facere ipsum, vel maxime qui voluptate recusandae accusamus autem est cupiditate earum rem provident repudiandae suscipit temporibus reiciendis iste voluptatem consectetur?
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint debitis, ea molestiae quaerat sequi odit illo ab, non vero eum exercitationem, distinctio officia quas. Repellat numquam unde placeat quo fuga!
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit facere ipsum, vel maxime qui voluptate recusandae accusamus autem est cupiditate earum rem provident repudiandae suscipit temporibus reiciendis iste voluptatem consectetur?
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint debitis, ea molestiae quaerat sequi odit illo ab, non vero eum exercitationem, distinctio officia quas. Repellat numquam unde placeat quo fuga!
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit facere ipsum, vel maxime qui voluptate recusandae accusamus autem est cupiditate earum rem provident repudiandae suscipit temporibus reiciendis iste voluptatem consectetur?
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint debitis, ea molestiae quaerat sequi odit illo ab, non vero eum exercitationem, distinctio officia quas. Repellat numquam unde placeat quo fuga!
+    </pre>
+   </div>
+   <div class="auto">
+    <h1 style="text-align: center;">Auto</h1>
+    <pre>
+      Lorem, ipsum dolor sit amet
+    </pre>
+   </div>
+  </div>
+   
+   <!--Backgroud-Image  -->
+   <hr>
+   <div class="bg-body">
+    <div class="bg">
+      <h1 style="text-align: center; color: azure;">Backgroud Image</h1>
+    </div>
+  </div>
+
+  <!-- Combinators 
+              -Explain the relationship between listed selectors 
+              
+          = descendents
+        > = child
+        ~ = general sibling
+        + = adjacent sibling     
+  -->
+   <hr>
+   <div class="combinator-body">
+   <h1 style="text-align: center;">Combinators</h1>
+   <div class="combinator">
+    <p>This is 1</p>
+    <br>
+    <p>This is 2</p>
+     <br>
+    <div>
+      <p>This is 3</p>
+    </div>
+    <br>
+  </div>
+  
+    <p>This is 4</p>
+    <br>
+    <p>This is 5</p>
+    <br>
+    <p>This is 6</p>
+
+  </div>
+
+  <!-- button -->
+  <hr>
+  <h1 style=" text-align: center;">Button</h1>
+
+    <div class="button">
+      
+       <button type="submit" id="btn" onclick="window.location.href='#'" target=".blank">Save</button>
+    </div>
+    
+    <div class="button2">
+      <button type="submit" id="btn" onclick="window.location.href='#'" target=".blank">Submit</button>
+   </div>
+  
+
+  <div class="visited">
+  <a href="#" id="visited"> Fuck You</a>
+</div>
+<!-- Hover -->
+<hr>
+<h1 style="text-align: center;">Hover</h1>
+<div class="hover-body">
+<ul>
+    <li>Hover</li>
+    <li>2</li>
+    <li>3</li>
+    <li>4</li>
+    <li>5</li>
+</ul>
+
+<ul>
+  <li>not:hover</li>
+  <li>2</li>
+  <li>3</li>
+  <li>4</li>
+  <li>5</li>
+</ul>
+
+<div class="greetings">
+  <div id="greetings">Hi!
+    <p>Fuck you</p>
+  </div>  
+</div>
+
+</div>
+
+<!-- Pagination-->
+ <hr>
+ <div class="page">
+
+ <h1 style="text-align: center; font-size: 5em;">Pagination</h1>
+      <a href="/admin/pagination/page1.html" id="page">Page</a>
+    </div>
+
+    <!-- Flexbox -->
+    <hr>
+    <h1 style="text-align: center;">Flexbox</h1>
+    <div class="flex-body">
+
+      <div class="flex-container">
+        <div class="flex-box" id="flexbox1">1</div>
+        <div class="flex-box" id="flexbox2">2</div>
+        <div class="flex-box" id="flexbox3">3</div>
+        <div class="flex-box" id="flexbox4">4</div>
+        <div class="flex-box" id="flexbox5">5</div>
+        <div class="flex-box" id="flexbox6">6</div>
+        <div class="flex-box" id="flexbox7">7</div>
+        <div class="flex-box" id="flexbox8">8</div>
+      </div>
+
+    </div>
+
+    <!-- Transform -->
+    <hr>
+    <h1 style="text-align: center;">Transform</h1>
+    <div class="transform-body">
+      <div id="trans1">Hi</div>
+      <div id="trans2">Hi</div>
+      <div id="trans3">Hi</div>
+      <div id="trans4">Hi</div>
+    </div>
+     
+   
+    
+  </body>
+</html>

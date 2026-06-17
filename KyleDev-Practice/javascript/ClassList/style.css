@@ -1,0 +1,51 @@
+#myButton{
+  font-size: 4rem;
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+}
+#myButton1{
+  font-size: 4rem;
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+}
+#myButton2{
+  font-size: 4rem;
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+}
+#myButton3{
+  font-size: 4rem;
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  /* background-color: brown; */
+}
+#myButton4{
+  font-size: 4rem;
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  background-color: brown;
+}
+
+.enabled{
+  background-color: hsl(200, 100%, 70%); 
+  color: white;
+}
+.hover{
+  box-shadow: 0 0 10px hsl(0, 0%, 0%);
+  font-weight: bold;
+}
+
+.disable{
+  background-color: hsl(0, 0%, 4%);
+  color: rgb(58, 61, 61);
+}

@@ -1,0 +1,26 @@
+*{
+  margin: 0;
+  padding: 0rem;
+}
+body{
+  background: rgb(92, 88, 88);
+  height: 100%;
+  width: 100%;
+
+}
+.grid-container{
+  padding: 1em;
+  display: grid;
+  border: 2px red solid;
+  gap: 1em;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  /* padding: 2rem; */
+}
+.wrap{
+  background: rgb(156, 42, 42);
+  color: black;
+  border: black 1px solid;
+  border-radius: 5px;
+  text-align: center;
+  padding: 1rem;
+}
